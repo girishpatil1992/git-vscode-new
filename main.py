@@ -5,9 +5,12 @@ def add(a, b):
 def multiply(a, b):
     return a * b
 
+def subtract(a, b):
+    return a - b
 
 number1 = 10
 number2 = 5
 
 print("Addition:", add(number1, number2))
 print("Multiplication:", multiply(number1, number2))
+print("Subtraction:", subtract(number1, number2))
